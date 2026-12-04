@@ -2,7 +2,7 @@ AGENTS.md
 .DS_Store
 .trae
 .rules
-pitching/
+Presentation/
 scripts/start_api.sh
 scripts/start_admin.sh
 .agents
